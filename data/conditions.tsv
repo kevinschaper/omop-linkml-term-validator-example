@@ -1,0 +1,6 @@
+concept_id	concept_name	concept_label	domain_id
+OMOP:201826	TYPE_2_DIABETES	Type 2 diabetes mellitus	Condition
+OMOP:317009	ASTHMA	Asthma	Condition
+OMOP:316866	HYPERTENSION	Hypertensive disorder	Condition
+OMOP:4329847	MYOCARDIAL_INFARCTION	Myocardial infarction	Condition
+OMOP:9999999	FAKE_DISEASE	Totally fake disease	Condition

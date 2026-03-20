@@ -1,0 +1,2 @@
+ontology_adapters:
+  OMOP: simpleobo:vocab/omop_concepts.obo

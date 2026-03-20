@@ -1,0 +1,48 @@
+id: https://example.org/omop-conditions
+name: omop_conditions
+title: OMOP Condition Occurrence Schema
+description: >-
+  Example LinkML schema representing OMOP-style condition occurrences
+  with concept IDs validated against the OMOP vocabulary.
+
+prefixes:
+  linkml: https://w3id.org/linkml/
+  OMOP: http://athena.ohdsi.org/search-terms/terms/
+
+imports:
+  - linkml:types
+
+default_range: string
+
+classes:
+  ConditionOccurrence:
+    description: A record of a condition diagnosis for a person.
+    attributes:
+      person_id:
+        description: Identifier for the person with the condition.
+        range: integer
+        required: true
+      condition_concept:
+        description: The condition concept from the OMOP vocabulary.
+        range: ConditionConceptEnum
+        required: true
+
+enums:
+  ConditionConceptEnum:
+    description: OMOP condition concepts validated against the vocabulary.
+    permissible_values:
+      TYPE_2_DIABETES:
+        title: Type 2 diabetes mellitus
+        meaning: OMOP:201826
+      ASTHMA:
+        title: Asthma
+        meaning: OMOP:317009
+      HYPERTENSION:
+        title: Hypertension
+        meaning: OMOP:316866
+      MYOCARDIAL_INFARCTION:
+        title: Myocardial infarction
+        meaning: OMOP:4329847
+      FAKE_DISEASE:
+        title: Totally fake disease
+        meaning: OMOP:9999999

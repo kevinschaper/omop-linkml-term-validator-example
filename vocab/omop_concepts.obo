@@ -1,0 +1,23 @@
+format-version: 1.4
+ontology: omop
+idspace: OMOP http://athena.ohdsi.org/search-terms/terms/
+
+[Term]
+id: OMOP:201826
+name: Type 2 diabetes mellitus
+
+[Term]
+id: OMOP:317009
+name: Asthma
+
+[Term]
+id: OMOP:316866
+name: Hypertensive disorder
+
+[Term]
+id: OMOP:4329847
+name: Myocardial infarction
+
+[Term]
+id: OMOP:437312
+name: Bleeding
